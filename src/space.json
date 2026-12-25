@@ -1,0 +1,8 @@
+{
+  "description": "保养里程日期提醒油电成本年检保险维修史",
+  "entry": "client/dist/index.html",
+  "name": "爱车档案",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "car-file"
+}

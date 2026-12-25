@@ -1,0 +1,25 @@
+{
+  "spec": "1",
+  "name": "爱车档案",
+  "version": "1.0.0",
+  "category": "生活",
+  "tags": [
+    "保养提醒",
+    "年检保险",
+    "油电成本",
+    "维修记录"
+  ],
+  "summary": "保养年检保险提醒，油电成本一笔笔算清",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
